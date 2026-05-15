@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+/**Header.jsx**/
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 50px;
+  background-color: #2e4d3a;
+  font-family: "Pacifico", cursive;
+}
+.app-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+}
+.tag {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+}
+.app-name img {
+  height: 80px;
+}
+.tag img {
+  height: 80px;
+}
+
+.name {
+  font-weight: 100;
+  font-size: 2rem;
+  color: white;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  font-weight: 100;
+  color: #e07a2d;
+}
+
+/**RecipeCard.jsx**/
+
+main {
+  /**background image with opacity**/
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
+    url("/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 20px 0;
+  display: grid;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+article {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  width: min(1100px, 92vw);
+  min-height: 200px;
+  height: auto;
+  background-color: rgba(228, 224, 196, 0.262);
+  padding-right: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+.recipe-image {
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border-radius: 16px;
+}
+.recipe-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+.description {
+  font-family: "Inter", sans-serif;
+}
+
+.title {
+  font-family: "Playfair Display", serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  padding-bottom: 10px;
+}
+
+.desc-second {
+  display: flex;
+  gap: 30px;
+  padding-bottom: 10px;
+}
+
+.desc-third {
+  padding-bottom: 10px;
+  word-spacing: 30%;
+  line-height: 1.5;
+}
+
+.desc-forth {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ingredients {
+  display: flex;
+  gap: 10px;
+}
+
+.ingredients span {
+  font-weight: bold;
+}
+.ingredients-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  line-height: 1.2;
+}
+.click-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 160px;
+  gap: 10px;
+}
+.difficulty {
+  color: green;
+  border-radius: 5px;
+  width: fit-content;
+  padding: 5px;
+}
+.recipe-link {
+  padding: 10px;
+  background-color: rgba(212, 78, 11, 0.833);
+  border: none;
+  border-radius: 5px;
+  width: 120px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.recipe-link:hover {
+  transform: scale(1.03);
+  background-color: #e07a2d;
+  cursor: pointer;
+}
+
+.recipe-link a {
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+/**Tablet Layout**/
+@media (min-width: 769px) and (max-width: 1024px) {
+  article {
+    width: 90vw;
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .recipe-image {
+    width: 250px;
+    height: 220px;
+  }
+  .description {
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .desc-first {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .desc-second {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .desc-forth {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .recipe-link {
+    width: 80px;
+  }
+}
+
+/**Mobile Layout**/
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .tag {
+    justify-content: center;
+  }
+
+  article {
+    flex-direction: column;
+    width: 90vw;
+    height: auto;
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .recipe-image {
+    width: 100%;
+    height: 250px;
+  }
+
+  .description {
+    width: 100%;
+  }
+
+  .desc-first {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .desc-second {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .desc-forth {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .click-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
