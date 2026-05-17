@@ -136,4 +136,32 @@ export default [
     recipeLink:
       "https://sallysbakingaddiction.com/molten-chocolate-lava-cakes/",
   },
+
+  {
+    id: 8,
+    title: "Vegetable Biryani",
+    country: "India",
+    cookTime: "50 mins",
+    difficulty: "Medium",
+    vegetarian: true,
+    image: {
+      src: "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/12/veg-biryani-vegetable-biryani.jpg",
+      alt: "Vegetable Biryani image",
+    },
+    ingredients: [
+      "Basmati Rice",
+      "Carrot",
+      "Beans",
+      "Peas",
+      "Onion",
+      "Tomato",
+      "Yogurt",
+      "Biryani Masala",
+      "Mint",
+      "Coriander",
+    ],
+    description:
+      "A flavorful and aromatic rice dish loaded with mixed vegetables, spices, and fresh herbs.",
+    recipeLink: "https://www.indianhealthyrecipes.com/vegetable-biryani/",
+  },
 ];
